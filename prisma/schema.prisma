@@ -1,0 +1,30 @@
+// Prisma schema placeholder
+// Replace with your real schema
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Brand {
+  id    Int    @id @default(autoincrement())
+  name  String @unique
+  logo  String?
+  cars  Car[]
+}
+
+model Car {
+  id          Int      @id @default(autoincrement())
+  title       String
+  slug        String   @unique
+  description String?
+  price       Int
+  brandId     Int
+  brand       Brand    @relation(fields: [brandId], references: [id])
+  createdAt   DateTime @default(now())
+}
+
