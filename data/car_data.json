@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "generated_at": "2023-10-27T10:00:00Z",
+    "description": "Dummy data inventory mobil dan testimoni untuk pengembangan website mirip Oto.com",
+    "currency": "IDR"
+  },
+  "inventory": [
+    {
+      "id": "CAR-001",
+      "brand": "Toyota",
+      "model": "All New Veloz 1.5 Q CVT TSS",
+      "year": 2023,
+      "price_otr": 335800000,
+      "price_formatted": "Rp 335.800.000",
+      "condition": "New",
+      "transmission": "Automatic (CVT)",
+      "fuel_type": "Bensin",
+      "mileage_km": null,
+      "location": "Jakarta Selatan",
+      "stock": 5,
+      "description": "MPV keluarga 7-seater ternyaman di kelasnya. Dilengkapi fitur keselamatan canggih Toyota Safety Sense (TSS). Cocok untuk mobilitas harian di perkotaan maupun perjalanan jauh bersama keluarga.",
+      "features": [
+        "Toyota Safety Sense (TSS)",
+        "Wireless Charger",
+        "Electric Parking Brake with Auto Hold",
+        "9-inch Integrated Head Unit",
+        "Rear Seat Entertainment"
+      ],
+      "photos": [
+        "https://images.unsplash.com/photo-1678896789765-c64607b9602f?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?q=80&w=1000&auto=format&fit=crop"
+      ]
+    },
+    {
+      "id": "CAR-002",
+      "brand": "Honda",
+      "model": "CR-V 1.5L Turbo Prestige",
+      "year": 2021,
+      "price_otr": 485000000,
+      "price_formatted": "Rp 485.000.000",
+      "condition": "Used",
+      "transmission": "Automatic (CVT)",
+      "fuel_type": "Bensin",
+      "mileage_km": 25000,
+      "location": "Bandung",
+      "stock": 1,
+      "description": "SUV Premium bekas kondisi istimewa. Tangan pertama dari baru, servis record rutin di bengkel resmi Honda. Pajak hidup panjang. Interior bersih dan wangi seperti baru, siap pakai luar kota.",
+      "features": [
+        "Panoramic Sunroof",
+        "Honda Sensing",
+        "Power Tailgate with Kick Sensor",
+        "Leather Seats",
+        "Remote Engine Start"
+      ],
+      "photos": [
+        "https://images.unsplash.com/photo-1609521263047-28b99906949f?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1568844293986-9939e67c3390?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1000&auto=format&fit=crop"
+      ]
+    },
+    {
+      "id": "CAR-003",
+      "brand": "Hyundai",
+      "model": "Ioniq 5 Signature Long Range",
+      "year": 2024,
+      "price_otr": 859000000,
+      "price_formatted": "Rp 859.000.000",
+      "condition": "New",
+      "transmission": "Automatic (Single Speed Reduction Gear)",
+      "fuel_type": "Electric (EV)",
+      "mileage_km": null,
+      "location": "Surabaya",
+      "stock": 2,
+      "description": "Masa depan mobilitas ada di sini. Mobil listrik murni dengan desain retro-futuristik yang memukau. Jarak tempuh hingga 451 km dalam sekali pengisian daya. Nikmati keheningan dan akselerasi instan.",
+      "features": [
+        "Vehicle-to-Load (V2L)",
+        "Vision Roof",
+        "Premium Relaxation Seats",
+        "12.3-inch Digital Cluster",
+        "Smart Cruise Control"
+      ],
+      "photos": [
+        "https://images.unsplash.com/photo-1669112976970-0680d766b3c4?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1659038937868-4b45c1472c47?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1669112977041-87306c03641e?q=80&w=1000&auto=format&fit=crop"
+      ]
+    },
+    {
+      "id": "CAR-004",
+      "brand": "Mitsubishi",
+      "model": "Pajero Sport Dakar Ultimate 4x2",
+      "year": 2020,
+      "price_otr": 510000000,
+      "price_formatted": "Rp 510.000.000",
+      "condition": "Used",
+      "transmission": "Automatic (8-Speed)",
+      "fuel_type": "Diesel",
+      "mileage_km": 45000,
+      "location": "Medan",
+      "stock": 1,
+      "description": "Big SUV tangguh idaman keluarga Indonesia. Mesin diesel bertenaga namun irit. Kaki-kaki empuk, sangat siap menerjang segala medan. Unit terawat, bukan bekas banjir atau tabrakan.",
+      "features": [
+        "Sunroof",
+        "Blind Spot Warning",
+        "Power Tailgate",
+        "7 Airbags",
+        "Dual Zone AC"
+      ],
+      "photos": [
+        "https://images.unsplash.com/photo-1619682817481-e994891cd1f5?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1583121274602-3e2820c69888?q=80&w=1000&auto=format&fit=crop"
+      ]
+    },
+    {
+      "id": "CAR-005",
+      "brand": "Wuling",
+      "model": "Air ev Long Range",
+      "year": 2023,
+      "price_otr": 299500000,
+      "price_formatted": "Rp 299.500.000",
+      "condition": "New",
+      "transmission": "Automatic",
+      "fuel_type": "Electric (EV)",
+      "mileage_km": null,
+      "location": "Jakarta Pusat",
+      "stock": 10,
+      "description": "Solusi cerdas untuk mobilitas perkotaan yang padat. Mobil listrik mungil yang lincah, mudah parkir, dan sangat hemat biaya operasional. Jarak tempuh hingga 300km.",
+      "features": [
+        "Easy Home Charging",
+        "Dual Screens 10.25 inch",
+        "Keyless Entry",
+        "Synthetic Leather Seats",
+        "Electric Parking Brake"
+      ],
+      "photos": [
+        "https://images.unsplash.com/photo-1677578283420-0da06159fb2a?q=80&w=1000&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1626668893632-6f3a4466d22f?q=80&w=1000&auto=format&fit=crop"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "TESTI-001",
+      "customer_name": "Dimas Anggara",
+      "rating": 5,
+      "date": "2023-10-05",
+      "comment": "Awalnya ragu beli mobil bekas lewat online, tapi pas cek unit Pajero Sport di sini ternyata kondisinya jauh lebih bagus dari foto. Mesin kering, kaki-kaki senyap. Mantap!",
+      "photo_url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&h=200&auto=format&fit=crop"
+    },
+    {
+      "id": "TESTI-002",
+      "customer_name": "Sarah Wijaya",
+      "rating": 5,
+      "date": "2023-10-12",
+      "comment": "Pelayanan sales sangat ramah dan sabar menjelaskan fitur Honda HR-V terbaru. Proses pengajuan kredit juga dibantu sampai goal dalam 3 hari kerja. Recommended dealer!",
+      "photo_url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&h=200&auto=format&fit=crop"
+    },
+    {
+      "id": "TESTI-003",
+      "customer_name": "Budi Santoso",
+      "rating": 4,
+      "date": "2023-09-28",
+      "comment": "Unit Xpander Cross ready stock sesuai janji. Cuma proses penyerahan unit agak telat 1 jam dari jadwal karena antrian cuci mobil. Tapi overall puas dengan mobilnya.",
+      "photo_url": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&h=200&auto=format&fit=crop"
+    },
+    {
+      "id": "TESTI-004",
+      "customer_name": "Jessica Mila",
+      "rating": 5,
+      "date": "2023-10-20",
+      "comment": "Senang banget akhirnya punya mobil listrik Wuling Air ev! Buat antar jemput anak sekolah jadi hemat banget. Tim showroom juga ngajarin cara ngecas di rumah dengan detail.",
+      "photo_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&h=200&auto=format&fit=crop"
+    },
+    {
+      "id": "TESTI-005",
+      "customer_name": "Rian Saputra",
+      "rating": 3,
+      "date": "2023-09-15",
+      "comment": "Mobil Innova Reborn yang saya beli kondisinya oke. Tapi sayang bonus kaca film yang dijanjikan ternyata merek standar, bukan yang premium. Semoga kedepannya lebih transparan.",
+      "photo_url": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=200&h=200&auto=format&fit=crop"
+    },
+    {
+      "id": "TESTI-006",
+      "customer_name": "Fanny Indriani",
+      "rating": 5,
+      "date": "2023-10-25",
+      "comment": "Best experience! Trade-in mobil lama ke mobil baru dihargai cukup tinggi dibanding tempat lain. Proses tukar tambah sangat cepat dan gak ribet.",
+      "photo_url": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&h=200&auto=format&fit=crop"
+    },
+    {
+      "id": "TESTI-007",
+      "customer_name": "Pak H. Mamat",
+      "rating": 5,
+      "date": "2023-10-01",
+      "comment": "Saya ambil 3 unit Gran Max Pick Up untuk operasional toko bangunan. Dikasih diskon armada yang lumayan besar. Salesman kooperatif banget.",
+      "photo_url": "https://images.unsplash.com/photo-1552058544-f2b08422138a?q=80&w=200&h=200&auto=format&fit=crop"
+    },
+    {
+      "id": "TESTI-008",
+      "customer_name": "Eko Prasetyo",
+      "rating": 4,
+      "date": "2023-09-20",
+      "comment": "Beli Agya buat istri, proses cepat. Cuma plat nomor aslinya agak lama turunnya (hampir 1 bulan), untung dikasih surat jalan sementara.",
+      "photo_url": null
+    },
+    {
+      "id": "TESTI-009",
+      "customer_name": "Lidya Kusuma",
+      "rating": 5,
+      "date": "2023-10-22",
+      "comment": "Showroomnya bersih, nyaman, dan unit display lengkap. Anak saya senang main di kids corner pas saya lagi urus administrasi Fortuner.",
+      "photo_url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&h=200&auto=format&fit=crop"
+    },
+    {
+      "id": "TESTI-010",
+      "customer_name": "Kevin Sanjaya",
+      "rating": 5,
+      "date": "2023-10-27",
+      "comment": "Cari BMW bekas yang low KM susah-susah gampang. Untung nemu di sini, record service lengkap di Astra. Gak nyesel bayar agak mahal dikit tapi hati tenang.",
+      "photo_url": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=200&h=200&auto=format&fit=crop"
+    }
+  ],
+  "financing_data": {
+    "partners": [
+      {
+        "id": "FIN-001",
+        "name": "BCA Finance",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Bank_Central_Asia.svg/1200px-Bank_Central_Asia.svg.png",
+        "type": "Bank",
+        "min_dp_percent": 20,
+        "interest_rate_flat_per_year": 3.75,
+        "admin_fee": 2500000,
+        "description": "Bunga rendah & stabil untuk tenor 1-4 tahun."
+      },
+      {
+        "id": "FIN-002",
+        "name": "Mandiri Tunas Finance",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Bank_Mandiri_logo_2016.svg/1200px-Bank_Mandiri_logo_2016.svg.png",
+        "type": "Leasing",
+        "min_dp_percent": 15,
+        "interest_rate_flat_per_year": 4.5,
+        "admin_fee": 2000000,
+        "description": "Proses cepat, persetujuan mudah, DP ringan."
+      },
+      {
+        "id": "FIN-003",
+        "name": "Adira Finance",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Adira_Finance_logo.png",
+        "type": "Leasing",
+        "min_dp_percent": 10,
+        "interest_rate_flat_per_year": 6,
+        "admin_fee": 1500000,
+        "description": "Solusi tepat untuk mobil bekas & tenor panjang hingga 6 tahun."
+      },
+      {
+        "id": "FIN-004",
+        "name": "BSI Oto (Syariah)",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Bank_Syariah_Indonesia.svg/1200px-Bank_Syariah_Indonesia.svg.png",
+        "type": "Syariah",
+        "min_dp_percent": 25,
+        "interest_rate_flat_per_year": 0,
+        "margin_percent": 4,
+        "admin_fee": 1000000,
+        "description": "Angsuran tetap, bebas riba, akad Murabahah."
+      }
+    ],
+    "active_promos": [
+      {
+        "id": "PROMO-01",
+        "title": "Paket DP Minim",
+        "tagline": "Bawa Pulang Mobil Impian Cuma Bayar 10 Juta!",
+        "terms": "Berlaku untuk unit LCGC (Agya, Calya, Brio) tahun 2019 ke atas.",
+        "valid_until": "2023-12-31"
+      },
+      {
+        "id": "PROMO-02",
+        "title": "Bunga 0% Spesial",
+        "tagline": "Cicilan Ringan Tanpa Bunga",
+        "terms": "Khusus tenor 1 tahun dengan DP minimal 50%.",
+        "valid_until": "2023-11-30"
+      },
+      {
+        "id": "PROMO-03",
+        "title": "Bonus Asuransi All Risk",
+        "tagline": "Bebas Cemas Selama 1 Tahun",
+        "terms": "Setiap pembelian unit SUV diatas Rp 400 Juta secara kredit.",
+        "valid_until": "2023-12-31"
+      }
+    ]
+  }
+}

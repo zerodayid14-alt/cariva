@@ -1,0 +1,24 @@
+<svg width="240" height="120" viewBox="0 0 240 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Nanggroe Mobil Logo</title>
+  <desc id="desc">Stylized red car silhouette with orange swoosh and brand text</desc>
+  <defs>
+    <linearGradient id="carGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f87171" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+    <linearGradient id="swooshGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="120" fill="#030712" rx="12" />
+  <path d="M25 70c25-25 75-38 110-30 16 3.8 32 12.8 40 20 12 11 17 33-2 33H61c-28 0-49-16-36-23 6.5-3.5 12-6 21-0.5z" fill="url(#carGradient)" />
+  <path d="M30 92c30 22 130 32 180-18" fill="none" stroke="url(#swooshGradient)" stroke-width="10" stroke-linecap="round" />
+  <path d="M38 45c20-12 54-18 78-10" fill="none" stroke="#fcd34d" stroke-width="6" stroke-linecap="round" />
+  <text x="120" y="82" fill="#f9fafb" font-family="'Inter', 'Segoe UI', sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+    NANGGROE MOBIL
+  </text>
+  <text x="120" y="104" fill="#f97316" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" text-anchor="middle" letter-spacing="2">
+    JUAL BELI CASH / CREDIT
+  </text>
+</svg>

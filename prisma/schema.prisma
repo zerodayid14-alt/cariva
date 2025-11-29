@@ -1,5 +1,4 @@
-// Prisma schema placeholder
-// Replace with your real schema
+// Prisma schema for CARIVA - Premium Car Marketplace
 
 datasource db {
   provider = "postgresql"
@@ -10,21 +9,178 @@ generator client {
   provider = "prisma-client-js"
 }
 
+// Enums
+enum CarCondition {
+  NEW
+  USED
+}
+
+enum Transmission {
+  MANUAL
+  AUTOMATIC
+  CVT
+  DCT
+}
+
+enum FuelType {
+  GASOLINE
+  DIESEL
+  HYBRID
+  ELECTRIC
+}
+
+enum StockStatus {
+  AVAILABLE
+  RESERVED
+  SOLD
+  INDENT
+}
+
+enum InquiryType {
+  GENERAL
+  TEST_DRIVE
+  FINANCING
+  SELL_CAR
+}
+
+enum InquiryStatus {
+  NEW
+  CONTACTED
+  QUALIFIED
+  CLOSED
+}
+
+enum UserRole {
+  ADMIN
+  SALES
+}
+
+// Models
+
 model Brand {
-  id    Int    @id @default(autoincrement())
-  name  String @unique
-  logo  String?
-  cars  Car[]
+  id        Int      @id @default(autoincrement())
+  name      String   @unique
+  logo      String?
+  slug      String   @unique
+  cars      Car[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([slug])
 }
 
 model Car {
-  id          Int      @id @default(autoincrement())
-  title       String
-  slug        String   @unique
-  description String?
-  price       Int
-  brandId     Int
-  brand       Brand    @relation(fields: [brandId], references: [id])
-  createdAt   DateTime @default(now())
+  id                  Int          @id @default(autoincrement())
+  brandId             Int
+  brand               Brand        @relation(fields: [brandId], references: [id], onDelete: Cascade)
+
+  // Basic Info
+  model               String
+  variant             String?
+  year                Int
+  price               Decimal      @db.Decimal(12, 2)
+  condition           CarCondition
+  color               String?
+  slug                String       @unique
+  description         String?
+  thumbnail           String?
+  images              String[]     @default([])
+
+  // Specifications
+  engineCapacity      Int?         // cc
+  power               Int?         // PS
+  torque              Int?         // Nm
+  transmission        Transmission
+  fuelType            FuelType
+  seats               Int?
+  doors               Int?
+  mileage             Int?         // km
+  features            Json?        @default("[]")
+
+  // Location & Status
+  city                String?
+  province            String?
+  stock               StockStatus  @default(AVAILABLE)
+  isFeatured          Boolean      @default(false)
+  isPromoted          Boolean      @default(false)
+
+  // Financing
+  dpMinimum           Decimal?     @db.Decimal(12, 2)
+  installmentEstimate Decimal?     @db.Decimal(12, 2)
+
+  // Analytics
+  views               Int          @default(0)
+
+  // Relations
+  reviews             Review[]
+  inquiries           Inquiry[]
+
+  // Timestamps
+  createdAt           DateTime     @default(now())
+  updatedAt           DateTime     @updatedAt
+
+  @@index([brandId, year])
+  @@index([isFeatured])
+  @@index([isPromoted])
+  @@index([slug])
 }
+
+model Review {
+  id         Int      @id @default(autoincrement())
+  carId      Int
+  car        Car      @relation(fields: [carId], references: [id], onDelete: Cascade)
+
+  name       String
+  email      String
+  rating     Int      // 1-5
+  title      String
+  comment    String
+  isApproved Boolean  @default(false)
+
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([carId, isApproved])
+}
+
+model Inquiry {
+  id        Int           @id @default(autoincrement())
+  carId     Int?
+  car       Car?          @relation(fields: [carId], references: [id], onDelete: SetNull)
+
+  type      InquiryType
+  name      String
+  email     String
+  phone     String
+  message   String
+  status    InquiryStatus @default(NEW)
+  notes     String?
+
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  @@index([status])
+  @@index([type])
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String   @unique
+  password  String   // hashed
+  role      UserRole @default(ADMIN)
+  avatar    String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Setting {
+  id        Int      @id @default(autoincrement())
+  key       String   @unique
+  value     Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
 
